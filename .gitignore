@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+models/
+_to_delete/
+
+_to_delete/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.env
